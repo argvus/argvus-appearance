@@ -3,7 +3,9 @@ title: وال پیپرز
 description: بلٹ ان اور حسب ضرورت ARGVUS وال پیپر استعمال کریں۔
 ---
 
-                                     ﺯﺮﭙﯿﭘ ﻝﺍﻭ ﻞﯾﺍ ﺲﮑﯾﺍ ﯽﺟ ﯼﺍ ﯽﭘ ﮯﺟ ﮦﺪﺷ ﻝﺎﭩﺴﻧﺍ`argvus-wallpapers` under `/usr/share/backgrounds/argvus/`   ﮧﮐ ﺎﺴﯿﺟ ﮟﯿﮨ ﮯﺌﮔ ﮯﯿﮐ ﻢﻈﻨﻣ ﮧﯾ ،ﮟﯿﻣ **ﺯﺮﭙﯿﭘ ﻝﺍﻭ → ﻞﮑﺷ ﯼﺮﮨﺎﻇ → ﺮﭩﻨﯿﺳ ﻝﻭﺮﭩﻨﮐ** .`Abstract` or `Landscape`                                                                    ﻂﺳﻮﺗ ﺮﮭﭘ ،`Dark` or `Light`                                                                          ﮍﺟ .`argvus-dark.jxl` and `argvus-light.jxl`۔ﮯﮨ ﯽﺗﺮﮐ ﻝﺎﻤﻌﺘﺳﺍ ﻮﮐ ﮞﻮﻠﺋﺎﻓ ﯼﺪﯾﺮﺠﺗ ﻑﺮﺻ ﮓﻨﭽﺋﻮﺳ ﻢﯿﮭﺗ ۔ﮟﯿﮨ ﯽﺗﻮﮨ ﺮﮨﺎﻇ ﺖﺤﺗ ﮯﮐ ﺲﭘﻭﺮﮔ `abstract/dark` and `abstract/light`                           ﮟﯿﺋﺎﺑﺩ ۔ﮟﯿﮨ ﺏﺎﺨﺘﻧﺍ ﯽﺘﺳﺩ ﯼﺭﺎﯿﺘﺧﺍ ﮟﯿﻠﺋﺎﻓ ﭗﯿﮑﺳﺍ ﮉﻨﯿﻟ ;`SUPER + Y`۔ﮯﮨ ﯽﺗﺎﺟ ﻦﺑ ﺖﻟﺎﺣ ﺮﭙﯿﭘ ﻝﺍﻭ ﺕﺭﻭﺮﺿ ِﺐﺴﺣ ﯽﮐ ﻑﺭﺎﺻ ﻞﺋﺎﻓ ﮦﺪﺷ ﺐﺨﺘﻨﻣ ؛ﮯﮨ ﯽﺗﺮﮐ ﻝﻮﺒﻗ ﺮﯾﻮﺼﺗ
+                                     شامل JPEG XL وال پیپرز `/usr/share/backgrounds/argvus/` میں نصب ہوتے ہیں۔ کنٹرول سینٹر انہیں مجموعے اور موڈ کے مطابق دکھاتا ہے۔ پہلے سے طے شدہ تصاویر تجریدی مجموعے میں ہیں۔ `SUPER + Y` وال پیپرز کی اسکرین کھولتا ہے، جہاں پہلا اختیار ذاتی فولڈر سے تصویر منتخب کرتا ہے۔
+
+Doctor Doom Dark کے وال پیپر **وال پیپرز → فن → گہرا** میں ہیں۔ تھیم بدلنے پر اس کے منشور میں درج تصویر استعمال ہوتی ہے۔
 
 
 
@@ -15,4 +17,4 @@ The user-facing appearance controls use the Hyprland helper  $XDG_CONFIG_HOME/ar
 
 ﮟﯿﮭﮑﯾﺩ ۔ﮯﮨ ﺎﺗﺎﺟ ﻮﮨ ﻝﺎﻌﻓ ﺮﭙﯿﭘ ﻝﺍﻭ ﺎﮐ ﺱﺍ ﮯﺳ ﮯﻧﺮﮐ ﯽﺋﻼ﻿ﭘﺍ ﮯﺳﺍ ؛ﮯﮨ ﺎﺗﻮﮨ ﻝﺎﭩﺴﻧﺍ ﻢﯿﮭﺗ [                                                      ﺪﻣﺁﺮﺑ ﺭﻭﺍ ﺪﻣﺁﺭﺩ ﯽﮐ ﺰﻤﯿﮭﺗ](/docs/components/argvus-themes/import-and-export/).
 
-- [بصری تھیم منتخب کنندہ](./theme-selector.md)
+- [بصری تھیم منتخب کنندہ](../theme-selector/)
