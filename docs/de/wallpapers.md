@@ -4,7 +4,7 @@ description: Verwenden Sie integrierte und benutzerdefinierte ARGVUS-Hintergrund
 ---
 Die integrierten JPEG XL-Hintergrundbilder werden von `argvus-wallpapers` unter `/usr/share/backgrounds/argvus/` installiert. In **Kontrollzentrum → Erscheinungsbild → Hintergrundbilder** sind sie als `Abstract`, `Landscape`, `Art` organisiert, dann nach `Dark` oder `Light`. Die Stammdateien `argvus-dark.jxl` und `argvus-light.jxl` erscheinen unter den abstrakten Fallback-Gruppen. Drücken Sie `SUPER + Y`, um diesen Bildschirm des Kontrollzentrums direkt zu öffnen. Der erste Eintrag akzeptiert auch ein benutzerdefiniertes Bild von HOME; die ausgewählte Datei wird zum benutzerdefinierten Hintergrundbild des Benutzers.
 
-Die Bilder von Doctor Doom Dark stehen unter **Hintergrundbilder → Kunst → Dunkel**. Beim Themenwechsel gilt das im Manifest angegebene Bild.
+Beim Themenwechsel gilt das im Manifest angegebene Bild.
 
 Der erste Eintrag öffnet einen Dateiauswahldialog für ein benutzerdefiniertes Bild. Ein ausgewähltes benutzerdefiniertes Hintergrundbild wird als `/appearance/wallpaper` zusammen mit `/appearance/wallpaper_custom` in der kanonischen Konfiguration gespeichert, und `argvus config` projiziert es in die Hyprland-Hintergrundbildkonfiguration, die von der Sitzung verwendet wird. Es bleibt aktiv, bis eine Themen- oder Modusänderung das Hintergrundbild dieses Themas erneut anwendet. Exportieren Sie das aktive Thema, um das aktuelle Hintergrundbild einzuschließen und es im exportierten Thema zu bewahren. `$XDG_CONFIG_HOME/argvus/.wallpaper-custom` ist nur ein Eingabefeld für die alte Migration.
 

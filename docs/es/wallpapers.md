@@ -4,7 +4,7 @@ description: Usa fondos de pantalla ARGVUS integrados y personalizados.
 ---
 Los fondos de pantalla JPEG XL integrados son instalados por `argvus-wallpapers` bajo `/usr/share/backgrounds/argvus/`. En **Centro de control → Apariencia → Fondos de pantalla**, están organizados como `Abstract`, `Landscape`, `Art`, luego por `Dark` o `Light`. Los archivos raíz `argvus-dark.jxl` y `argvus-light.jxl` aparecen bajo los grupos de reserva abstractos. Presiona `SUPER + Y` para abrir directamente esta pantalla del Centro de control. La primera entrada también acepta una imagen personalizada desde HOME; el archivo seleccionado se convierte en el estado de fondo de pantalla personalizado del usuario.
 
-Los fondos de Doctor Doom Dark están en **Fondos de pantalla → Arte → Oscuro**. Al cambiar de tema se usa la imagen de su manifiesto.
+Al cambiar de tema se usa la imagen de su manifiesto.
 
 La primera entrada abre un selector de archivos para una imagen personalizada. Un fondo de pantalla personalizado seleccionado se guarda como `/appearance/wallpaper` junto con `/appearance/wallpaper_custom` en la configuración canónica, y `argvus config` lo proyecta en la configuración de fondo de pantalla de Hyprland utilizada por la sesión. Permanece activo hasta que un cambio de tema o modo reaplica el fondo de pantalla de ese tema. Exporta el tema activo para incluir el fondo de pantalla actual y conservarlo en el tema exportado. `$XDG_CONFIG_HOME/argvus/.wallpaper-custom` es solo una entrada de migración heredada.
 

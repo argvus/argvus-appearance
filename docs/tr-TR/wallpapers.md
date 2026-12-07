@@ -5,7 +5,7 @@ description: Yerleşik ve özel ARGVUS duvar kağıtlarını kullanın.
 
 `argvus-wallpapers` tarafından `/usr/share/backgrounds/argvus/` altında yerleşik JPEG XL duvar kağıtları kuruludur. **Kontrol Merkezi → Görünüm → Duvar Kağıtları** bölümünde, `Abstract`, `Landscape`, `Art` olarak düzenlenmiş, ardından `Dark` veya `Light` altına sıralanmıştır. Root `argvus-dark.jxl` ve `argvus-light.jxl` dosyaları soyut yedekleme grupları altında görünür. Bu Kontrol Merkezi ekranını doğrudan açmak için `SUPER + Y` tuşuna basın. İlk giriş ayrıca HOME'dan özel bir görüntü kabul eder; seçilen dosya kullanıcının özel duvar kağıdı durumu olur.
 
-Doctor Doom Dark duvar kâğıtları **Duvar Kâğıtları → Sanat → Koyu** bölümündedir. Tema değiştirilirken bildirgede belirtilen görsel kullanılır.
+Tema değiştirilirken bildirgede belirtilen görsel kullanılır.
 
 İlk giriş, özel bir görüntü için bir dosya seçiciyi açar. Seçilen bir özel duvar kağıdı, kanonik yapılandırmada `/appearance/wallpaper_custom` ile birlikte `/appearance/wallpaper` olarak depolanır ve Soyut, bunu oturum tarafından tüketilen Hyprland duvar kağıdı yapılandırmasına yansıtır. Bir tema veya mod değişikliği o temanın duvar kağıdını yeniden uygulayana kadar etkin kalır. Geçerli duvar kağıdını eklemek ve dışa aktarılan temada korumak için etkin temayı dışa aktarın. Manzara yalnızca eski bir geçiş girişidir.
 
