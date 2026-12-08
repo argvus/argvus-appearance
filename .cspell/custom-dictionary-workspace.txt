@@ -38,3 +38,9 @@ srcdest
 streetsidesoftware
 updpkgsums
 zst
+archlinux
+NOPASSWD
+srcinfo
+mapfile
+orbitbits
+ORBITBITS
