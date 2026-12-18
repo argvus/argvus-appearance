@@ -12,6 +12,7 @@ ARGVUS_BOOTSTRAP="${ARGVUS_BOOTSTRAP:-${ARGVUS_SYSTEM_CONFIG:-/usr/share/argvus}
 BACKLIGHT_DEV="${ARGVUS_BACKLIGHT_DEV:-}"
 BRIGHTNESS_DEV=""
 BACKEND="none"
+NOTIFICATION_ICON="display-brightness"
 
 detect_backend() {
   BACKEND="none"
@@ -85,14 +86,14 @@ apply() {
   case "$BACKEND" in
     none)
       notify_error "$(argvus_tr appearance brightness.title_short)" \
-        "$(argvus_tr appearance brightness.unavailable)"
+        "$(argvus_tr appearance brightness.unavailable)" "$NOTIFICATION_ICON"
       return 1
       ;;
     brightnessctl) apply_brightnessctl "$_value" || return 1 ;;
     ddcutil) apply_ddcutil "$_value" || return 1 ;;
   esac
   _current="$(read_brightness)"
-  notify_send "$(argvus_tr appearance brightness.title_short)" "${_current}%"
+  notify_send "$(argvus_tr appearance brightness.title_short)" "${_current}%" "$NOTIFICATION_ICON"
 }
 
 select_menu() {
@@ -119,7 +120,8 @@ select_menu() {
       ;;
     night-light)
       if ! argvus config display night-light toggle; then
-        notify_error "$(argvus_tr appearance brightness.title_short)" "$(argvus_tr appearance brightness.night_light_failed)"
+        notify_error "$(argvus_tr appearance brightness.title_short)" \
+          "$(argvus_tr appearance brightness.night_light_failed)" "$NOTIFICATION_ICON"
         return 1
       fi
       ;;
