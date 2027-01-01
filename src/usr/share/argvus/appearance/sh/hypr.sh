@@ -76,15 +76,9 @@ hypr_wallpaper_runtime_config() {
   printf '%s\n' "$_runtime_config"
 }
 
+# True when argvus-start found that this session draws with the CPU.
 hypr_low_power_session() {
-  [ "${ARGVUS_LOW_POWER:-0}" = "1" ] && return 0
-
-  if command -v systemd-detect-virt >/dev/null 2>&1; then
-    systemd-detect-virt --vm >/dev/null 2>&1
-    return $?
-  fi
-
-  return 1
+  [ "${ARGVUS_LOW_POWER:-0}" = "1" ]
 }
 
 hypr_apply_swaybg_wallpaper() {
@@ -130,13 +124,8 @@ hypr_apply_wallpaper() {
   pkill -x swaybg 2>/dev/null || true
   pkill -x hyprpaper 2>/dev/null || true
 
-  # The packaged wallpapers are JPEG XL. Prefer the backend that can load the
-  # format before trying the low-power fallback, which may support fewer image
-  # codecs depending on the installed build.
-  case "$_wallpaper_path" in
-    *.jxl) hypr_apply_hyprpaper_wallpaper "$_wallpaper_path" && return 0 ;;
-  esac
-
+  # hyprpaper needs GPU buffers. Without a GPU it stays alive and shows nothing,
+  # so a CPU session starts with swaybg, which draws in shared memory.
   if hypr_low_power_session; then
     hypr_apply_swaybg_wallpaper "$_wallpaper_path" && return 0
   fi
